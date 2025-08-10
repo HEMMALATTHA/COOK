@@ -1,0 +1,269 @@
+:root {
+    --light-green: #c8e6a6;
+    --dark-red: #a54b4b;
+    --text-color: #555;
+    --border-color: #ccc;
+    --light-bg: #f9f7f4;
+}
+
+
+.main-container {
+    width: 100%;
+    max-width: 1000px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+    margin:200px auto auto auto;
+}
+
+
+
+.signup-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--light-bg);
+    border-radius: 10px;
+      margin:100px auto auto auto;
+}
+
+.signup-header {
+    font-size: 2em;
+    font-weight: bold;
+    color: #fff;
+    background-color: var(--light-green);
+    padding: 10px 40px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.signup-form {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text-color);
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-input::placeholder {
+    color: #a0a0a0;
+}
+
+.form-input:focus {
+    border-color: var(--dark-red);
+}
+
+.submit-button {
+    background-color: var(--dark-red);
+    color: #fff;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 25px;
+}
+
+.submit-button:hover {
+    background-color: #8a3f3f;
+}
+
+.signup-footer {
+    margin-top: 25px;
+    font-size: 1em;
+    display: flex;
+    gap: 15px;
+}
+
+.login-link, .forgot-password-link {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+    transition: text-decoration 0.3s;
+}
+
+.login-link:hover, .forgot-password-link:hover {
+    text-decoration: underline;
+}
+
+.terms-text {
+    text-align: center;
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+.terms-text a {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* --- Responsive Media Conditions --- */
+
+/* For devices between 300px and 600px wide */
+@media (min-width: 300px) and (max-width: 600px) {
+    .main-container {
+        width: 98%;
+        padding: 10px;
+    }
+    
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .nav-menu {
+        gap: 15px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-item {
+        font-size: 12px;
+    }
+    
+    .nav-item .icon img {
+        width: 20px;
+    }
+    
+    .nav-item .text {
+        display: none; 
+    }
+
+    .signup-header {
+        font-size: 1.6em;
+        padding: 8px 30px;
+        margin-bottom: 20px;
+    }
+
+    .signup-form {
+        gap: 20px;
+    }
+
+    .form-label {
+        margin-bottom: 5px;
+    }
+
+    .form-input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .submit-button {
+        font-size: 1em;
+        padding: 12px;
+        margin-top: 20px;
+    }
+
+    .signup-footer {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .terms-text {
+        font-size: 0.8em;
+        margin-top: 20px;
+    }
+}
+
+/* For devices between 601px and 768px wide */
+@media (min-width: 601px) and (max-width: 768px) {
+    .main-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .header {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-item {
+        font-size: 13px;
+    }
+
+    .nav-item .icon img {
+        width: 22px;
+    }
+
+    .signup-header {
+        font-size: 1.8em;
+        padding: 10px 35px;
+        margin-bottom: 25px;
+    }
+
+    .signup-form {
+        gap: 22px;
+    }
+
+    .form-input {
+        padding: 11px;
+        font-size: 15px;
+    }
+
+    .submit-button {
+        font-size: 1.1em;
+        padding: 14px;
+        margin-top: 22px;
+    }
+
+    .signup-footer {
+        margin-top: 22px;
+        gap: 12px;
+    }
+
+    .terms-text {
+        font-size: 0.85em;
+        margin-top: 22px;
+    }
+}

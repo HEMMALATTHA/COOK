@@ -1,0 +1,284 @@
+
+.featured-courses-wrapper {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.featured-courses-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 50px;
+}
+
+.featured-courses-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    height: 500px;
+}
+
+/* Course Card */
+.course-card-box {
+    width: 320px;
+    padding:25px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: url('../images/foodbg.jpg'); /* Replace with your image file name */
+    background-size: cover;
+    background-position: center;
+}
+
+.course-card-box::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.55); /* Dark overlay */
+    z-index: 0;
+}
+
+.course-card-content {
+    position: relative;
+    z-index: 1;
+    padding: 25px 20px;
+}
+
+.course-card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.course-card-description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.course-card-offer {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.course-card-price {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.course-card-price span {
+    font-weight: bold;
+    margin-left: 10px;
+    color: #ffffff;
+}
+
+.course-learn-btn {
+    display: inline-block;
+    background-color: #c23d3d;
+    color: #ffffff;
+    padding: 10px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.course-learn-btn:hover {
+    background-color: #a53030;
+}
+
+/* Responsive: Tablet */
+@media (max-width: 1024px) {
+    .course-card-box {
+        width: 45%;
+    }
+}
+
+/* Responsive: Mobile */
+@media (max-width: 768px) {
+    .course-card-box {
+        width: 100%;
+    }
+}
+.home3-wrapper {
+  padding: 40px 20px;
+ 
+}
+
+.home3-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.home3-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* CARD with background image */
+.home3-card {
+  width: 350px;
+  height: 580px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* TEXT OVER IMAGE */
+.home3-text {
+  position: absolute;
+  top: 0;
+  /* bottom:500; */
+  left: 0;
+  padding: 20px;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  color: #000;
+}
+
+.home3-text > * {
+  max-width: 200px;
+  width: 100%;
+}
+.home3-heading {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 20px;
+ margin-top: 20px;
+  color:white;
+}
+
+.home3-text p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 100px;
+  text-align: justify;
+  
+  
+}
+
+.home3-offer {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.home3-price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.home3-btn {
+  background-color: #b9313a;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 15px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 50px;
+  font-weight: bold;
+}
+
+.home3-btn:hover {
+  background-color: #a0232a;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .home3-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .home3-card {
+    width: 100%;
+  }
+}
+
+.home4-banner {
+  background-image: url('../images/Group\ 40.png');
+  background-size: cover;
+  background-position: center;
+  width: 1200px;
+  height: 500px;
+  margin: 40px auto;
+  border-radius: 15px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .home4-banner {
+    height: 280px;
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home4-banner {
+    height: 200px;
+    border-radius: 10px;
+  }
+}
+
+
+.faq-footer-text {
+  margin-top: 60px;
+  font-size: 28px;
+  font-weight: bold;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-footer-btn {
+  display: inline-block;
+  margin-top: 20px;
+  margin-left: 300px;
+  background: #b9313a;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.faq-footer-btn:hover {
+  background-color: #a2202d;
+}
+
+/* Media Queries */
+
+
+@media (max-width: 600px) {
+  
+
+  .faq-footer-btn {
+    padding: 10px 24px;
+  }
+}

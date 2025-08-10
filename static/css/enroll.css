@@ -1,0 +1,441 @@
+:root {
+    --light-green: #c8e6a6;
+    --dark-red: #a54b4b;
+    --text-color: #555;
+    --border-color: #ccc;
+    --light-bg: #f9f7f4;
+}
+
+
+
+
+/* Common container styles for all pages */
+.login-container, .signup-container, .forget-container, .enroll-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--light-bg);
+    border-radius: 10px;
+    margin-top: 150px;
+}
+.enroll-container {
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--light-bg);
+    border-radius: 10px;
+    margin: 150px auto auto auto;
+    max-width: 80%;;
+}
+
+
+/* Header styles for all pages */
+.login-header, .signup-header, .forget-header, .enroll-header {
+    font-size: 2em;
+    font-weight: bold;
+    color: #fff;
+    background-color: var(--light-green);
+    padding: 10px 40px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Common form styles for all pages */
+.login-form, .signup-form, .forget-form{
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.enroll-form {
+ width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text-color);
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-input::placeholder {
+    color: #a0a0a0;
+}
+
+.form-input:focus {
+    border-color: var(--dark-red);
+}
+
+.submit-button {
+    background-color: var(--dark-red);
+    color: #fff;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 25px;
+}
+
+.submit-button:hover {
+    background-color: #8a3f3f;
+}
+
+/* Footer styles for login and signup */
+.login-footer, .signup-footer {
+    margin-top: 25px;
+    font-size: 1em;
+    display: flex;
+    gap: 15px;
+}
+
+.signup-link, .forgot-password-link, .login-link {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+    transition: text-decoration 0.3s;
+}
+
+.signup-link:hover, .forgot-password-link:hover, .login-link:hover {
+    text-decoration: underline;
+}
+
+.terms-text {
+    text-align: center;
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+.terms-text a {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Error message styling */
+.error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: none;
+}
+
+/* --- ENROLL PAGE SPECIFIC STYLES --- */
+.program-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.gstin-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.gstin-option input {
+    margin-right: 10px;
+}
+
+.subtotal-section, .discount-section, .total-payable-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    max-width: 400px;
+}
+
+.total-payable-section {
+    font-weight: bold;
+    font-size: 1.1em;
+    padding-top: 20px;
+}
+
+.incl-gst {
+    font-size: 0.8em;
+    font-weight: normal;
+}
+
+.coupon-section {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.coupon-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.coupon-input:focus {
+    border-color: var(--dark-red);
+}
+
+.apply-coupon-button {
+    background-color: var(--light-green);
+    color: #fff;
+    font-size: 1em;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.apply-coupon-button:hover {
+    background-color: #b0d192;
+}
+
+.payment-options {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.payment-button {
+    background-color: #fff;
+    color: var(--text-color);
+    border: 2px solid var(--light-green);
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+.payment-button:hover {
+    background-color: var(--light-green);
+    color: #fff;
+}
+
+.pay-button {
+    margin-top: 30px;
+}
+
+.enroll-footer {
+    margin-top: 30px;
+    font-size: 1em;
+}
+
+.enroll-footer a {
+    color: var(--dark-red);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* --- Responsive Media Conditions --- */
+
+/* For devices between 300px and 600px wide */
+@media (min-width: 300px) and (max-width: 600px) {
+    .main-container {
+        width: 98%;
+        padding: 10px;
+    }
+    
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .nav-menu {
+        gap: 15px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-item {
+        font-size: 12px;
+    }
+    
+    .nav-item .icon img {
+        width: 20px;
+    }
+    
+    .nav-item .text {
+        display: none; 
+    }
+
+    .login-header, .signup-header, .forget-header, .enroll-header {
+        font-size: 1.6em;
+        padding: 8px 30px;
+        margin-bottom: 20px;
+    }
+
+    .login-form, .signup-form, .forget-form, .enroll-form {
+        gap: 20px;
+    }
+
+    .form-label {
+        margin-bottom: 5px;
+    }
+
+    .form-input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .submit-button {
+        font-size: 1em;
+        padding: 12px;
+        margin-top: 20px;
+    }
+
+    .login-footer, .signup-footer {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .terms-text {
+        font-size: 0.8em;
+        margin-top: 20px;
+    }
+
+    /* Enroll page specific responsiveness */
+    .program-title {
+        font-size: 1.2em;
+    }
+
+    .coupon-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .apply-coupon-button {
+        width: 100%;
+    }
+
+    .payment-options {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .payment-button {
+        width: 100%;
+    }
+}
+
+/* For devices between 601px and 768px wide */
+@media (min-width: 601px) and (max-width: 768px) {
+    .main-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .header {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-item {
+        font-size: 13px;
+    }
+
+    .nav-item .icon img {
+        width: 22px;
+    }
+
+    .login-header, .signup-header, .forget-header, .enroll-header {
+        font-size: 1.8em;
+        padding: 10px 35px;
+        margin-bottom: 25px;
+    }
+
+    .login-form, .signup-form, .forget-form, .enroll-form {
+        gap: 22px;
+    }
+
+    .form-input {
+        padding: 11px;
+        font-size: 15px;
+    }
+
+    .submit-button {
+        font-size: 1.1em;
+        padding: 14px;
+        margin-top: 22px;
+    }
+
+    .login-footer, .signup-footer {
+        margin-top: 22px;
+        gap: 12px;
+    }
+
+    .terms-text {
+        font-size: 0.85em;
+        margin-top: 22px;
+    }
+    
+    /* Enroll page specific responsiveness */
+    .program-title {
+        font-size: 1.3em;
+    }
+
+    .payment-options {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .payment-button {
+        width: 100%;
+    }
+}

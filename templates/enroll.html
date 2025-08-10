@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+
+{% block title %}Enroll- Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/enroll.css') }}">
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> -->
+{% endblock %}
+{% block content %}
+
+<div class="enroll-container">
+ <div class="enroll-header">ENROLL</div>
+ <h2 class="program-title">BAKERY BUSINESS ACCELERATOR PROGRAM</h2>
+ <form id="enroll-form" class="enroll-form">
+ <div class="form-group">
+ <label for="name-field" class="form-label">NAME</label>
+ <input type="text" id="name-field" name="name" class="form-input" placeholder="Your Name">
+ <div class="error-message" id="name-error"></div>
+ </div>
+ <div class="form-group">
+ <label for="email-field" class="form-label">E MAIL</label>
+ <input type="email" id="email-field" name="email" class="form-input" placeholder="example@gmail.com">
+ <div class="error-message" id="email-error"></div>
+ </div>
+ <div class="form-group">
+ <label for="mobile-field" class="form-label">MOBILE NUMBER</label>
+ <input type="tel" id="mobile-field" name="mobile" class="form-input" placeholder="Enter your mobile number">
+ <div class="error-message" id="mobile-error"></div>
+ </div>
+ 
+ <div class="gstin-option">
+ <input type="checkbox" id="gstin-checkbox" name="use_gstin">
+ <label for="gstin-checkbox">USE GSTIN For Claiming Input Tax (India)</label>
+ </div>
+ 
+ <div class="subtotal-section">
+ <div class="label">SUB TOTAL:</div>
+ <div class="value">INR 36000</div>
+ </div>
+ 
+ <div class="discount-section">
+ <div class="label">DISCOUNT:</div>
+ <div class="value">INR 0.00</div>
+ </div>
+ 
+ <div class="total-payable-section">
+ <div class="label">TOTAL PAYABLE: <br> <span class="incl-gst">(INCL. 10% GST)</span></div>
+ <div class="value">INR 36000.00</div>
+ </div>
+ 
+ <div class="coupon-section">
+ <input type="text" id="coupon-code" class="coupon-input" placeholder="COUPON CODE">
+ <button type="button" class="apply-coupon-button">APPLY COUPON</button>
+ </div>
+ 
+ <div class="payment-options">
+ <div class="upi-payment">
+ <button type="button" class="payment-button">+ UPI ID</button>
+ </div>
+ <div class="card-payment">
+ <button type="button" class="payment-button">+ CARD NUMBER</button>
+ </div>
+ </div>
+ 
+ <button type="submit" class="submit-button pay-button">SUBMIT & PAY NOW</button>
+ </form>
+ 
+ <div class="enroll-footer">
+ OR <a href="{{ url_for('login') }}" class="login-link">ALREADY HAVE AN ACCOUNT</a>
+ </div>
+ </div>
+ </div>
+<script src="{{ url_for('static', filename='js/enroll.js') }}"></script>
+{% endblock %}

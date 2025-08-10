@@ -1,0 +1,114 @@
+{% extends 'base.html' %}
+
+{% block title %}Programs- Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cloud.css') }}">
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> -->
+{% endblock %}
+{% block content %}
+
+<section class="cloud-banner-wrapper">
+    <div class="cloud-banner-content">
+      <h1 class="cloud-main-title">
+        Launch & Grow Your <span class="cloud-highlight">CLOUD KITCHEN</span> in the next 60 Days with the <br>
+        <strong>Bakery Accelerator Program</strong>
+      </h1>
+      <p class="cloud-subtitle">Even If You Don’t Have Any Prior Experience In Baking!</p>
+
+      <div class="cloud-info-block">
+        <div class="cloud-info-item">
+          <span class="cloud-icon">📅</span>
+          <span class="cloud-text">Batch II Start Date – 31st July 2024</span>
+        </div>
+        <div class="cloud-info-item">
+          <span class="cloud-icon">➕</span>
+          <span class="cloud-text">10+ Hrs Of Pre-Recorded Video Content</span>
+        </div>
+      </div>
+
+      <div class="cloud-feature-block">
+        <div class="cloud-feature-item">
+          <span class="cloud-icon">🍰</span>
+          <span class="cloud-text">100+ Baking Recipes</span>
+        </div>
+        <div class="cloud-feature-item">
+          <span class="cloud-icon">🎥</span>
+          <span class="cloud-text">Exclusive Masterclasses</span>
+        </div>
+        <div class="cloud-price">
+          Program Fees: <span class="cloud-strike">₹ 80,000</span> | <span class="cloud-bold">INR 28,000/-</span>
+        </div>
+        <a href="/enroll" class="cloud-enroll-btn">ENROLL NOW</a>
+        <p class="cloud-note">We’re looking for Action Takers. Program open for 50 participants only</p>
+      </div>
+    </div>
+
+    <div class="cloud-image-holder">
+      <img src="{{ url_for('static', filename='images/image 3.png') }}" alt="Chef Image" class="cloud-chef-img">
+    </div>
+  </section>
+<section class="features-section">
+
+    <!-- Row One -->
+    <div class="features-row" id="row-one">
+      <div class="feature-item" id="feature1">
+        <i class="fas fa-pen icon"></i>
+        <p class="feature-text">
+          1 YEAR ACCESS TO EXCLUSIVE<br>
+          RECIPE VEDIOS,NOT<br>
+          AVAILABLE ON YOUTUBE
+        </p>
+      </div>
+      <div class="feature-item" id="feature2">
+        <i class="fas fa-bullseye icon"></i>
+        <p class="feature-text">
+          MORE THAN 140<br>
+          DOWNLOADABLE SIGNATURE<br>
+          RECIPES FROM THE MASTERCHEF
+        </p>
+      </div>
+      <div class="feature-item" id="feature3">
+        <i class="fas fa-utensils icon"></i>
+        <p class="feature-text">
+          LEARN HOW TO COOK<br>
+          DISHES FROM BASIC TO<br>
+          ADVANCED RECIPES
+        </p>
+      </div>
+    <!-- </div> -->
+
+    <!-- Row Two -->
+    <!-- <div class="features-row" id="row-two"> -->
+      <div class="feature-item" id="feature4">
+        <i class="fas fa-list icon"></i>
+        <p class="feature-text">
+          WATCH VEDIO UNLIMITED<br>
+          TIMES AND DOWNLOAD<br>
+          RECIPES PDFS,
+        </p>
+      </div>
+      <div class="feature-item" id="feature5">
+        <i class="fas fa-tablet-alt icon"></i>
+        <p class="feature-text">
+          LEARN FROM ANYWHERE WITH<br>
+          ANY DEVICE–MOBILE,<br>
+          DESKTOP,OR LAPTOP
+        </p>
+      </div>
+      <div class="feature-item" id="feature6">
+        <i class="fas fa-certificate icon"></i>
+        <p class="feature-text">
+          COURSE COMPLETION<br>
+          CERTIFICATE
+        </p>
+      </div>
+    </div>
+
+  </section>
+<div class="faq-footer-text">
+    <p><strong>Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.</strong></p>
+    <a href="/allcourse" class="faq-footer-btn">VIEW COURSES</a>
+  </div>
+{% endblock %}
+ 
+

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Flavour Theory{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+{% block head %}{% endblock %}
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="nav-container">
+    <div class="logo-section">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Flavour Theory Logo" class="logo-img">
+    </div>
+    <ul class="nav-links">
+      <li><a href="/" class="nav-item">HOME</a></li>
+      <li><a href="/about" class="nav-item">ABOUT</a></li>
+
+      <!-- PROGRAMS with dropdown -->
+      <li class="dropdown">
+        <a href="#" class="nav-item">PROGRAMS <span class="dropdown-icon">&#9660;</span></a>
+        <ul class="dropdown-menu">
+          <li><a href="/bakery" class="dropdown-item">BAKERY BUSINESS ACCELERATOR PROGRAM</a></li>
+          <li><a href="/cloud" class="dropdown-item">CLOUD KITCHEN ACCELERATOR</a></li>
+        </ul>
+      </li>
+
+      <!-- COURSES -->
+      <li><a href="/allcourse" class="nav-item">COURSES <span class="dropdown-icon">&#9660;</span></a></li>
+      <li><a href="/contact" class="nav-item">CONTACT</a></li>
+    </ul>
+
+    <div class="login-section">
+      <a href="/login" class="login-btn">LOGIN</a>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+<footer class="footer-container">
+  <div class="footer-content">
+    <!-- Logo Section -->
+    <div class="footer-column footer-logo">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="footer-logo-img">
+     
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column footer-links">
+      <h4 class="footer-heading">HOME</h4>
+      <ul>
+        <li><a href="/about">ABOUT US</a></li>
+        <li><a href="/bakery">PROGRAMS</a></li>
+        <li><a href="/allcourse">COURSES</a></li>
+      </ul>
+    </div>
+
+    <!-- Courses -->
+    <div class="footer-column footer-courses">
+      <h4 class="footer-heading">COURSES</h4>
+      <ul>
+        <li><a href="#">THE GOOD GUT PROGRAM</a></li>
+        <li><a href="#">FOOD LOOK GOOD</a></li>
+        <li><a href="#">STRAT YOUR BUSINESS FROM HOME–NON VEG& VEG</a></li>
+        <li><a href="#">STRAT YOUR FOOD BUSINESS FROM HOME–VEG ONLY</a></li>
+        <li><a href="#">IMMUNITY BOOSTER RECIPES</a></li>
+        <li><a href="#">INDIA’S FAVOURITES: RESTAURANTS AND HOME STYLE DISHES</a></li>
+        <li><a href="#">VEGETARIAN DELIGHT</a></li>
+        <li><a href="#">GARNISHING & PLATING</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column footer-contact">
+      <h4 class="footer-heading">CONTACT</h4>
+      <p><i class="fa fa-map-marker-alt"></i> FLOVERTHEORY ACADAMY<br>1234, OLIVE STREET,<br>CHENNAI – 021</p>
+      <p><i class="fa fa-envelope"></i> Info@Flovertheoryacadamy.In</p>
+      <p><i class="fa fa-phone"></i> 044–987 6785 5677</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

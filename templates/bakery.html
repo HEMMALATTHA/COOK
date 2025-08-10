@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+
+{% block title %}Programs- Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/bakery.css') }}">
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> -->
+{% endblock %}
+{% block content %}
+
+<h1 class="bakstart">BAKERY BUSINESS ACCELERATOR PROGRAM</h1>
+<h1 class="baksubstart">Program Limited to 50 Peoples only!</h1>
+<div class="bak4-banner"></div>
+
+<section class="features-section">
+
+    <!-- Row One -->
+    <div class="features-row" id="row-one">
+      <div class="feature-item" id="feature1">
+        <i class="fas fa-pen icon"></i>
+        <p class="feature-text">
+          1 YEAR ACCESS TO EXCLUSIVE<br>
+          RECIPE VEDIOS,NOT<br>
+          AVAILABLE ON YOUTUBE
+        </p>
+      </div>
+      <div class="feature-item" id="feature2">
+        <i class="fas fa-bullseye icon"></i>
+        <p class="feature-text">
+          MORE THAN 140<br>
+          DOWNLOADABLE SIGNATURE<br>
+          RECIPES FROM THE MASTERCHEF
+        </p>
+      </div>
+      <div class="feature-item" id="feature3">
+        <i class="fas fa-utensils icon"></i>
+        <p class="feature-text">
+          LEARN HOW TO COOK<br>
+          DISHES FROM BASIC TO<br>
+          ADVANCED RECIPES
+        </p>
+      </div>
+    <!-- </div> -->
+
+    <!-- Row Two -->
+    <!-- <div class="features-row" id="row-two"> -->
+      <div class="feature-item" id="feature4">
+        <i class="fas fa-list icon"></i>
+        <p class="feature-text">
+          WATCH VEDIO UNLIMITED<br>
+          TIMES AND DOWNLOAD<br>
+          RECIPES PDFS,
+        </p>
+      </div>
+      <div class="feature-item" id="feature5">
+        <i class="fas fa-tablet-alt icon"></i>
+        <p class="feature-text">
+          LEARN FROM ANYWHERE WITH<br>
+          ANY DEVICE–MOBILE,<br>
+          DESKTOP,OR LAPTOP
+        </p>
+      </div>
+      <div class="feature-item" id="feature6">
+        <i class="fas fa-certificate icon"></i>
+        <p class="feature-text">
+          COURSE COMPLETION<br>
+          CERTIFICATE
+        </p>
+      </div>
+    </div>
+
+  </section>
+<div class="faq-footer-text">
+    <p><strong>Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.</strong></p>
+    <a href="/allcourse" class="faq-footer-btn">VIEW COURSES</a>
+  </div>
+{% endblock %}
+ 

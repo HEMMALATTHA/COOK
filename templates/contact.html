@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact- Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> -->
+{% endblock %}
+{% block content %}
+
+<section class="support-container">
+    
+    <div class="support-form-left">
+      <div class="support-title">
+        <img src="https://img.icons8.com/ios-filled/50/user.png" alt="icon" class="support-icon" />
+        <h1 class="support-heading">ACADEMY SUPPORT</h1>
+      </div>
+
+      <h2 class="support-subheading">SUBMIT A TICKET</h2>
+
+      <form class="support-form">
+        <label for="requester">REQUESTER<span>*</span></label>
+        <input type="email" id="requester" placeholder="EMAIL" required />
+
+        <label for="subject">SUBJECT<span>*</span></label>
+        <input type="text" id="subject" placeholder="Enter your subject" required />
+
+        <label for="description">DESCRIPTION<span>*</span></label>
+        <textarea id="description" rows="5" placeholder="Describe your issue..." required></textarea>
+
+        <div class="file-upload">
+          <p class="attach-file">+ ATTACH A FILE</p>
+        </div>
+
+        <div class="recaptcha-box">
+          <div class="fake-captcha">
+            <div class="check-box"></div>
+            <span>I'M NOT A ROBOT</span>
+            <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" class="recaptcha-logo" />
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="submit-btn">SUBMIT</button>
+          <button type="reset" class="cancel-btn">CANCEL</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="support-image-right">
+      <img src="{{ url_for('static', filename='images/contact.png') }}" alt="Support Image" />
+    </div>
+  </section>
+<div class="faq-footer-text">
+    <p><strong>Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.</strong></p>
+    <a href="/allcourse" class="faq-footer-btn">VIEW COURSES</a>
+  </div>
+{% endblock %}

@@ -1,0 +1,235 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+{% block content %}
+  <div class="course-section" id="cooking-course-section">
+    <div class="course-image" id="chef-image-container">
+      <img src="{{ url_for('static', filename='images/chef.png') }}" alt="Chef" class="chef-img" id="chef-image">
+    </div>
+     
+    <div class="course-content" id="course-text-content">
+       <div class="course-inner-box">
+      <h2 class="course-heading" id="main-course-heading">TAKE YOUR COOKING SKILLS<br>TO THE NEXT LEVEL WITH MASTER CHEFS</h2>
+      <p class="course-description" id="course-description-text">
+        CULINARY TIPS AND TRICKS STRAIGHT FROM THE EXPERT, ON HOW TO COOK SCRUMPTIOUS, INSTAGRAM READY, LIP SMACKING DISHES THAT ARE CLEAN, HEALTHY, AND ENERGIZING.
+      </p>
+      <a href="/allcourse" class="view-courses-btn" id="view-courses-button">VIEW COURSES</a>
+    </div>
+    </div>
+ </div>
+
+
+ <section class="featured-courses-wrapper">
+        <h2 class="featured-courses-heading">FEATURED COURSES</h2>
+
+        <div class="featured-courses-grid">
+
+            <!-- Course 1 -->
+            <div class="course-card-box" id="gut-program-card">
+                <div class="course-card-content">
+                    <h3 class="course-card-title">THE GOOD GUT PROGRAM</h3>
+                    <p class="course-card-description">
+                        In Just 4 Weeks, Say Goodbye To Bloating, Constipation, Inflammation & Acidity.
+                        Plus Gain More Energy & Boost Immunity
+                    </p>
+                    <p class="course-card-offer">Get 70% OFF</p>
+                    <p class="course-card-price">₹ 4999 <span>₹ 1499</span></p>
+                    <a href="#" class="course-learn-btn">LEARN MORE</a>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card-box" id="look-good-card">
+                <div class="course-card-content">
+                    <h3 class="course-card-title">LOOK GOOD COURSE</h3>
+                    <p class="course-card-description">
+                        In Just 30 Days, Discover Time Tested & Science Backed Insights, Remedies And Recipes.
+                    </p>
+                    <p class="course-card-offer">New Launch Offer | Get 88% OFF</p>
+                    <p class="course-card-price">₹ 42,995 <span>₹ 4,999</span></p>
+                    <a href="#" class="course-learn-btn">LEARN MORE</a>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card-box" id="food-business-card">
+                <div class="course-card-content">
+                    <h3 class="course-card-title">Start Your Food Business From Home</h3>
+                    <p class="course-card-description">
+                        Learn How To Start Your Food Business From Home, And Run A Successful Home Brand.
+                    </p>
+                    <p class="course-card-offer">New Launch Offer | Get 70% OFF</p>
+                    <p class="course-card-price">₹ 4999 <span>₹ 1,499</span></p>
+                    <a href="#" class="course-learn-btn">LEARN MORE</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+   <div class="home3-wrapper">
+  <h2 class="home3-title">ALL COURSES</h2>
+
+  <div class="home3-grid">
+
+    <!-- CARD 1 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">IMMUNITY BOOSTER RECIPES</h3>
+        <p>Live Well And Boost Your Immunity With Time-Tested Immunity Booster Recipes From The Expert In Indian Cuisine</p>
+        <div class="home3-offer">Limited Period Offer – Get 40% OFF</div>
+        <div class="home3-price"><del>₹4000</del> ₹1,999</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">GARNISHING & PLATING COURSE</h3>
+        <p>Take Professional Cues From MasterChef Sanjeev Kapoor To Excel In The Art Of Food Presentation!</p>
+        <div class="home3-offer">Limited Period Offer – Get 60% OFF</div>
+        <div class="home3-price"><del>₹999</del> ₹399</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">COOKING AT HOME – RESTAURANT STYLE</h3>
+        <p>Cook Amazing Restaurant Style Dishes And Change Everyday Home Cooked Dishes Into Exceptional Ones</p>
+        <div class="home3-offer">Get 90% OFF</div>
+        <div class="home3-price"><del>₹6000</del> ₹1,999</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">VEGETARIAN'S DELIGHT</h3>
+        <p>Cook The Tastiest VEGETARIAN Dishes Using Everyday Ingredients For Your Loved Ones At Home. A True Delight!</p>
+        <div class="home3-offer">Get 37% OFF</div>
+        <div class="home3-price"><del>₹4000</del> ₹2,499</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">BASIC COOKING FOR SINGLES</h3>
+        <p>Impress Friends And Save Money By Making Amazing Food On Your Own Like The MasterChef. From How To Use A Cooker</p>
+        <div class="home3-offer">Limited Period Offer – Get 67% OFF</div>
+        <div class="home3-price"><del>₹5999</del> ₹1,999</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="home3-card" style="background-image: url('{{ url_for('static', filename='images/courses.png') }}');">
+      <div class="home3-text">
+        <h3 class="home3-heading">INDIA’S FAVOURITES</h3>
+        <p>Impress Friends And Save Money By Making Amazing Food On Your Own Like The MasterChef. From How To Use A Cooker</p>
+        <div class="home3-offer">Limited Period Offer – Get 67% OFF</div>
+        <div class="home3-price"><del>₹6000</del> ₹1,999</div>
+        <button class="home3-btn">LEARN MORE</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<div class="home4-banner"></div>
+
+
+
+<section class="faq-block" id="faq-section">
+  <h2 class="faq-heading">FAQ’S</h2>
+
+  <div class="faq-wrapper">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">1. How do I find a recipe on your website?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Use the search bar or browse by category to find your favorite recipe.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">2. Can I save my favorite recipes?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Yes, you can save them in your personal dashboard after signing up.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">3. How do I submit my own recipes?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">There’s a ‘Submit Recipe’ form in your account section.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">4. Are the recipes suitable for beginners?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Absolutely! We have recipes for all skill levels including beginners.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">5. How do I know if a recipe is vegan, gluten-free, or dairy-free?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Every recipe includes dietary tags to help identify special diets.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">6. Can I print recipes from the website?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Yes! Use the print icon located on each recipe page.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">7. Do you offer video tutorials?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Yes, many recipes come with video walkthroughs.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">8. Can I share recipes with my friends and family?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Use the share icons on recipe pages to send via email or social media.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">9. How can I contact you if I have questions or suggestions?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">You can reach us via the contact form or email listed in the footer.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">10. Is there a mobile app for this website?
+        <span class="faq-arrow">▼</span>
+      </button>
+      <div class="faq-answer">Yes! Available on both Android and iOS stores.</div>
+    </div>
+  </div>
+
+  <div class="faq-footer-text">
+    <p><strong>Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.</strong></p>
+    <a href="/allcourse" class="faq-footer-btn">VIEW COURSES</a>
+  </div>
+</section>
+
+{% endblock %}

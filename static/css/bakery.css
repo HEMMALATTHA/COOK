@@ -1,0 +1,152 @@
+.faq-footer-text {
+  margin-top: 60px;
+  font-size: 32px;
+  font-weight: 500;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.faq-footer-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #b9313a;
+  color: #fff;
+  padding: 12px 15px;
+  border-radius: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 120px;
+  font-size: 20px;
+}
+
+.faq-footer-btn:hover {
+  background-color: #a2202d;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+ 
+
+  .faq-footer-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .faq-footer-text {
+    font-size: 16px;
+  }
+
+  .faq-footer-btn {
+    padding: 10px 24px;
+  }
+}
+.features-section {
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+.features-row {
+  background-color: #aad25a;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.feature-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* ---------- Media Query 1: Tablet ---------- */
+@media (max-width: 992px) {
+  .features-row {
+    flex-direction: column;
+    padding: 40px 25px;
+  }
+
+  .feature-item {
+    margin-bottom: 30px;
+  }
+
+  .icon {
+    font-size: 2rem;
+  }
+
+  .feature-text {
+    font-size: 1rem;
+  }
+}
+
+/* ---------- Media Query 2: Mobile ---------- */
+@media (max-width: 576px) {
+  .features-row {
+    padding: 30px 20px;
+  }
+
+  .icon {
+    font-size: 1.8rem;
+  }
+
+  .feature-text {
+    font-size: 0.95rem;
+  }
+}
+
+
+.bakstart{
+    text-align: center;
+    margin-top: 100px;
+}
+.baksubstart{
+    text-align: center;
+    font-weight: bolder;
+}
+.bak4-banner {
+  background-image: url('../images/pgm2.png');
+  background-size: cover;
+  background-position: center;
+  width: 1200px;
+  height: 800px;
+  margin: 40px auto;
+  border-radius: 15px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .bak4-banner {
+    height: 280px;
+    width:240px;
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .bak4-banner {
+    height: 200px;
+    height:200px;
+    border-radius: 10px;
+  }
+}

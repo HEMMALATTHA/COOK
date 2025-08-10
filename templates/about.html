@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Flavour Theory{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+{% block content %}
+<div class="about-wrapper">
+        <div class="about-left">
+            <h1 class="headline">MORE POWER TO YOUR COOKING!<br>THROUGH LEARNING</h1>
+            <p class="description">
+                Discover A Better Way Of Cooking Amazing Dishes
+                With Recipes Specially Curated By The Most
+                Celebrated Face In The Indian Cuisine.
+            </p>
+            <a href="/allcourse" class="cta-button">VIEW COURSES</a>
+        </div>
+        <div class="about-right">
+            <img src="{{ url_for('static', filename='images/chefabt.png') }}" alt="Chef Cooking">
+        </div>
+    </div>
+
+
+    <section class="aboutus-section" id="aboutus-section">
+        <div class="aboutus-container">
+            <h1 class="aboutus-title">ABOUT US</h1>
+            <p class="aboutus-intro">
+                Welcome to Flavour theory, your go-to place for delicious recipes, culinary inspiration, and a community of food lovers!
+            </p>
+            <p class="aboutus-mission">
+                At Flavour theory, we believe that cooking is more than just preparing food—it's about creativity, joy, and bringing people together. Whether you're a seasoned chef or just starting your culinary journey, our mission is to make cooking easy, fun, and accessible to everyone.
+            </p>
+        </div>
+    </section>
+
+         <h1 class="story-heading">OUR STORY</h1>
+
+    <div class="story-section" id="our-story">
+        <div class="story-overlay">
+           
+            <p class="story-text">
+                Our journey began with a passion for food and the desire to share it with others. Flavour theory, a passionate home cook and food enthusiast, started the website to create a space where anyone, no matter their skill level, could discover new recipes, learn helpful cooking tips, and explore a world of flavors.
+            </p>
+            <p class="story-text">
+                Over the years, our team has grown, but our core values remain the same: to inspire home cooks everywhere to embrace the magic of the kitchen and make every meal a special occasion.
+            </p>
+        </div>
+    </div>
+
+
+     <section class="offer-section" id="offer-section">
+        <div class="offer-container">
+            <h2 class="offer-title">WHAT WE OFFERS</h2>
+            <ul class="offer-list">
+                <li>
+                    <span class="offer-highlight">Tasty Recipes:</span>
+                    From quick weeknight dinners to indulgent desserts, our recipes cover every occasion and dietary preference.
+                    Each recipe is tested and designed to be easy to follow, so you can enjoy the process as much as the result!
+                </li>
+                <li>
+                    <span class="offer-highlight">Helpful Cooking Tips:</span>
+                    Our step-by-step guides, cooking hacks, and ingredient substitutions will help you master new techniques and cook with confidence.
+                </li>
+                <li>
+                    <span class="offer-highlight">Community of Food Lovers:</span>
+                    Join our vibrant community of home cooks, share your own recipes, leave reviews, and inspire others.
+                    We believe cooking is even more enjoyable when shared!
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="home4-banner"></div>
+  <h2 class="values-title">OUR VALUES</h2>
+     <section class="values-section" id="our-values-id">
+        <div class="values-content-box">
+            <div class="values-text-content">
+                <ul>
+                    <li><strong>Simplicity:</strong> We keep our recipes simple and approachable, so even beginners can enjoy cooking.</li>
+                    <li><strong>Creativity:</strong> We encourage experimenting in the kitchen, mixing ingredients, and discovering new flavors.</li>
+                    <li><strong>Community:</strong> We foster a space where food lovers can learn, share, and grow together.</li>
+                    <li><strong>Quality:</strong> Every recipe is crafted with care, ensuring only the best makes it to your plate.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+     <div class="faq-footer-text">
+    <p><strong>Homemakers to busy executives, budding chefs to food entrepreneurs, grandparents to moms, health conscious people or foodies – there’s a course for all.</strong></p>
+    <a href="/allcourse" class="faq-footer-btn">VIEW COURSES</a>
+  </div>
+{% endblock %}

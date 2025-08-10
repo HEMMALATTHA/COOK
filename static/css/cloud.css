@@ -1,0 +1,264 @@
+.faq-footer-text {
+  margin-top: 60px;
+  font-size: 32px;
+  font-weight: 500;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.faq-footer-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #b9313a;
+  color: #fff;
+  padding: 12px 15px;
+  border-radius: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 120px;
+  font-size: 20px;
+}
+
+.faq-footer-btn:hover {
+  background-color: #a2202d;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+ 
+
+  .faq-footer-text {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .faq-footer-text {
+    font-size: 16px;
+  }
+
+  .faq-footer-btn {
+    padding: 10px 24px;
+  }
+}
+.features-section {
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+.features-row {
+  background-color: #aad25a;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.feature-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* ---------- Media Query 1: Tablet ---------- */
+@media (max-width: 992px) {
+  .features-row {
+    flex-direction: column;
+    padding: 40px 25px;
+  }
+
+  .feature-item {
+    margin-bottom: 30px;
+  }
+
+  .icon {
+    font-size: 2rem;
+  }
+
+  .feature-text {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 576px) {
+  .features-row {
+    padding: 30px 20px;
+  }
+
+  .icon {
+    font-size: 1.8rem;
+  }
+
+  .feature-text {
+    font-size: 0.95rem;
+  }
+}
+.cloud-banner-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-image: url('../images/cloudbg.png');
+  background-size: cover;
+  background-position: center;
+  padding: 60px 50px;
+  position: relative;
+  overflow: hidden;
+  max-width: 80%;
+  margin: 100px auto auto auto;
+  border-radius: 20px;
+}
+
+.cloud-banner-content {
+  color: white;
+  max-width: 70%;
+  z-index: 2;
+}
+
+.cloud-main-title {
+  font-size: 2.3rem;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.cloud-highlight {
+  color: #d0ff5c;
+}
+
+.cloud-subtitle {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+
+.cloud-info-block {
+  margin: 25px 0;
+}
+
+.cloud-info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cloud-feature-block {
+  margin-top: 30px;
+}
+
+.cloud-feature-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cloud-icon {
+  font-size: 1.3rem;
+  margin-right: 12px;
+}
+
+.cloud-price {
+  font-size: 1.3rem;
+  margin: 20px 0;
+}
+
+.cloud-strike {
+  text-decoration: line-through;
+  color: #eee;
+}
+
+.cloud-bold {
+  font-weight: 700;
+  color: #fff;
+}
+
+.cloud-enroll-btn {
+  display: inline-block;
+  background-color: #c64343;
+  padding: 12px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.cloud-note {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #ffc0c0;
+}
+
+.cloud-image-holder {
+  position: relative;
+  z-index: 1;
+}
+
+.cloud-chef-img {
+  width: 400px;
+  height: auto;
+  border-radius: 50%;
+  border: 6px solid #aadf3e;
+  object-fit: cover;
+  margin-top: 150px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .cloud-banner-wrapper {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .cloud-banner-content {
+    max-width: 100%;
+  }
+
+  .cloud-image-holder {
+    margin-top: 30px;
+  }
+
+  .cloud-chef-img {
+    width: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .cloud-main-title {
+    font-size: 1.6rem;
+  }
+
+  .cloud-subtitle,
+  .cloud-price,
+  .cloud-info-item,
+  .cloud-feature-item {
+    font-size: 1rem;
+  }
+
+  .cloud-enroll-btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+
+  .cloud-chef-img {
+    width: 180px;
+  }
+}
